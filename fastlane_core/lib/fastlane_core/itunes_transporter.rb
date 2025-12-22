@@ -319,7 +319,7 @@ module FastlaneCore
         "xcrun altool",
         "--upload-app",
         build_credential_params(username, password, jwt, api_key),
-        ("--asc-provider #{provider_short_name}" unless use_api_key || provider_short_name.to_s.empty?),
+        ("--provider-public-id #{provider_short_name}" unless use_api_key || provider_short_name.to_s.empty?),
         platform_option(platform),
         file_upload_option(source),
         additional_upload_parameters,
